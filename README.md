@@ -38,7 +38,7 @@ and the training, evaluation and inference pipelines behind them.
 | 方向 | 我在做什么 | 搭档 |
 | :-- | :-- | :-- |
 | **具身 Agent 与 VLA** | 视觉—语言—动作模型如何在真实机器人上形成闭环：感知、执行、评估、再训练。 | <img src="assets/shiyuan-jielong.jpg" width="130"><br><img src="assets/xunren-jiqiang.jpg" width="78"> |
-| **大模型应用与评测** | LLM / VLM 从 Demo 到可落地的一公里：数据、评测、失败分析与迭代。 | <img src="assets/dimo.png" width="92"> |
+| **模型训练与调优** | 从 0 到 1 把模型训起来：数据配方、预训练 / 微调、超参与训练稳定性，尽量亲手实现。 | <img src="assets/dimo.png" width="92"> |
 | **推理与平台 Infra** | 把训练和推理服务做成可复用的平台，让实验跑得快、结果可复现。 | <img src="assets/meng-zhi-wangzhe.png" width="86"> |
 
 > 插图均来自《洛克王国》官方立绘 / 官方海报。
