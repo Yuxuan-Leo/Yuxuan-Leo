@@ -46,6 +46,12 @@ and the training, evaluation and inference pipelines behind them.
 ### 动态与论文
 
 - **2026.12** — 发布「具身智能入门学习笔记」，整理在 [飞书文档](https://gcn4n5t4l0vf.feishu.cn/wiki/Tu1pwFvhGiDKLTkuc1Cc072Xnmg)，持续更新。
-- **2022** — 独创「计算机组成原理」实验指导系列教程，连载于 [CSDN](https://blog.csdn.net/qq_62260432/article/details/129627790)。
+- **2022** — 独创「计算机组成原理」实验指导系列教程，连载于 [CSDN](https://blog.csdn.net/qq_62260432/article/details/129627790)。因官方限制，完整版已转为收费，可以先看 [预览版](https://blog.csdn.net/qq_62260432/article/details/171820066)。
 
 论文与预印本整理中，有进展会同步到 [主页](https://lyx12345345.github.io/)。
+
+### 关注的项目
+
+- [chengpeng-cp/nexus-agent](https://github.com/chengpeng-cp/nexus-agent) — 《Go 智能体开发实战》系列课程的配套源码，跟着做能复现一个生产级 Agent 平台。
+- [XianZS/PythonLearning](https://github.com/XianZS/PythonLearning) — 一份写得清楚、读起来轻松的 Python 学习资料仓库。
+- [ZhenyuePan/PineNote](https://github.com/ZhenyuePan/PineNote) — 支持所见即所得 / 源码双模式切换的 Markdown 编辑器。
