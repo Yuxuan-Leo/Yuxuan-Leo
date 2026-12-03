@@ -45,8 +45,8 @@ and the training, evaluation and inference pipelines behind them.
 
 ### 动态与论文
 
-- **2026.12** — 发布「具身智能入门学习笔记」，整理在 [飞书文档](https://gcn4n5t4l0vf.feishu.cn/wiki/Tu1pwFvhGiDKLTkuc1Cc072Xnmg)，持续更新。
-- **2022** — 独创「计算机组成原理」实验指导系列教程，连载于 [CSDN](https://blog.csdn.net/qq_62260432/article/details/129627790)。因官方限制，完整版已转为收费，可以先看 [预览版](https://blog.csdn.net/qq_62260432/article/details/171820066)。
+- **2026.12** — 发布「具身智能入门学习笔记」：感知—动作—VLA 闭环的入门整理，并收录 Infra、后端、多模态大模型笔记与具身方向面经，整理在 [飞书文档](https://gcn4n5t4l0vf.feishu.cn/wiki/Tu1pwFvhGiDKLTkuc1Cc072Xnmg)，持续更新。
+- **2022.04** — 独创「计算机组成原理」实验指导系列教程，连载于 [CSDN](https://blog.csdn.net/qq_62260432/article/details/129627790)。因官方限制，完整版已转为收费，可以先看 [预览版](https://blog.csdn.net/qq_62260432/article/details/171820066)。
 
 论文与预印本整理中，有进展会同步到 [主页](https://lyx12345345.github.io/)。
 
