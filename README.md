@@ -1,7 +1,7 @@
 # Liu Yuxuan
 
-MSc student in **AI & Robotics** at The Chinese University of Hong Kong, Shenzhen.
-Undergraduate in **Data Science & Big Data Technology** at Harbin Institute of Technology.
+MSc student in **AI & Robotics**.
+Undergraduate in **Data Science & Big Data Technology**.
 
 I work on embodied AI and the infrastructure that makes it run — VLA models, LLM / VLM applications,
 and the training, evaluation and inference pipelines behind them.
