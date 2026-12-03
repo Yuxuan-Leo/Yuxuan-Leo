@@ -31,10 +31,6 @@ and the training, evaluation and inference pipelines behind them.
 - **大模型应用与评测** — LLM / VLM 从 Demo 到可落地的一公里
 - **推理与训练基础设施** — 把训练和推理服务做成可复用的平台
 
-### 研究之外
+### 动态与论文
 
-我是《洛克王国：世界》的老玩家。这个从小玩到大的世界，是我对「精灵生态」和「开放世界」最早的想象。
-
-![《洛克王国：世界》官方主视觉](assets/roco-keyart.jpg)
-
-<sub>《洛克王国：世界》官方主视觉 · 来源 [rocom.qq.com](https://rocom.qq.com/)</sub>
+暂无公开的论文、预印本或动态，整理中。有进展会同步到 [主页](https://lyx12345345.github.io/)。
