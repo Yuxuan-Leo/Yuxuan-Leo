@@ -10,7 +10,7 @@ and the training, evaluation and inference pipelines behind them.
 **Focus** · Embodied Agent · VLA · LLM / VLM · Infra（推理 + 平台）
 **Stack** · Python · C++ · Go · PyTorch · Kubernetes
 
-[Homepage](https://lyx12345345.github.io/) · [GitHub](https://github.com/lyx12345345)
+[Homepage](https://lyx12345345.github.io/) · [GitHub](https://github.com/lyx12345345) · [Email](mailto:3621761593@qq.com)
 
 ---
 
