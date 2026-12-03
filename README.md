@@ -53,3 +53,5 @@ and the training, evaluation and inference pipelines behind them.
 ### 关注的项目
 
 - [RLinf/RPent](https://github.com/RLinf/RPent) — RPent: Agentic Infrastructure for the Physical World，面向物理世界的 Agent 基础设施（具身智能、机器人）。[文档](https://rpent.readthedocs.io/en/latest/)
+- [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) — Bash is all you need：从 0 到 1 搭一个 nano Claude Code 式 agent harness。
+- [chengpeng-cp/nexus-agent](https://github.com/chengpeng-cp/nexus-agent) — 《Go 智能体开发实战》配套源码，一集一次可运行的演进。
