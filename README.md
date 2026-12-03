@@ -52,6 +52,4 @@ and the training, evaluation and inference pipelines behind them.
 
 ### 关注的项目
 
-- [chengpeng-cp/nexus-agent](https://github.com/chengpeng-cp/nexus-agent) — 《Go 智能体开发实战》系列课程的配套源码，跟着做能复现一个生产级 Agent 平台。
-- [XianZS/PythonLearning](https://github.com/XianZS/PythonLearning) — 一份写得清楚、读起来轻松的 Python 学习资料仓库。
-- [ZhenyuePan/PineNote](https://github.com/ZhenyuePan/PineNote) — 支持所见即所得 / 源码双模式切换的 Markdown 编辑器。
+- [RLinf/RPent](https://github.com/RLinf/RPent) — RPent: Agentic Infrastructure for the Physical World，面向物理世界的 Agent 基础设施（具身智能、机器人）。[文档](https://rpent.readthedocs.io/en/latest/)
