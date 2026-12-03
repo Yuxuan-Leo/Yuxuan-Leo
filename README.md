@@ -4,4 +4,4 @@ MSc in **AI & Robotics** · CUHK-Shenzhen · BSc in **Data Science & Big Data Te
 
 Working on embodied agents, VLA, and the infrastructure behind training & inference.
 
-[3621761593@qq.com](mailto:3621761593@qq.com)
+[3621761593@qq.com](mailto:3621761593@qq.com) · [Homepage](https://lyx12345345.github.io/)
