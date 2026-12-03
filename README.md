@@ -7,7 +7,7 @@ I work on embodied AI and the infrastructure that makes it run — VLA models, L
 and the training, evaluation and inference pipelines behind them.
 
 **Now** · 在读研究生，机器人方向
-**Focus** · Embodied AI · VLA · LLM / VLM · Inference infra
+**Focus** · Embodied Agent · VLA · LLM / VLM · Infra（推理 + 平台）
 **Stack** · Python · C++ · Go · PyTorch · Kubernetes
 
 [Homepage](https://lyx12345345.github.io/) · [GitHub](https://github.com/lyx12345345)
