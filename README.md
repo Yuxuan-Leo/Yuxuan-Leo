@@ -28,10 +28,10 @@ and the training, evaluation and inference pipelines behind them.
 
 ### 教育
 
-| 时间 | 学校 | 专业 |
-| --- | --- | --- |
-| 在读 | 香港中文大学（深圳）· 数据科学学院 | 人工智能与机器人（硕士，机器人方向） |
-| 本科 | 哈尔滨工业大学 · 计算学部 | 数据科学与大数据技术 |
+| 时间 | 学校 | 专业 | 地点 |
+| --- | --- | --- | --- |
+| 在读 | 香港中文大学（深圳）· 数据科学学院 | 人工智能与机器人（硕士，机器人方向） | 📍 中国 · 深圳 |
+| 本科 | 哈尔滨工业大学 · 计算学部 | 数据科学与大数据技术 | 📍 中国 · 哈尔滨 |
 
 ### 方向
 
@@ -39,7 +39,7 @@ and the training, evaluation and inference pipelines behind them.
 | :-- | :-- | :-- |
 | **具身 Agent 与 VLA** | 视觉—语言—动作模型如何在真实机器人上形成闭环：感知、执行、评估、再训练。 | <img src="assets/shiyuan-jielong.jpg" width="130"><br><img src="assets/xunren-jiqiang.jpg" width="78"> |
 | **大模型应用与评测** | LLM / VLM 从 Demo 到可落地的一公里：数据、评测、失败分析与迭代。 | <img src="assets/dimo.png" width="92"> |
-| **推理与平台 Infra** | 把训练和推理服务做成可复用的平台，让实验跑得快、结果可复现。 | <img src="assets/jinglingwang.jpg" width="170"> |
+| **推理与平台 Infra** | 把训练和推理服务做成可复用的平台，让实验跑得快、结果可复现。 | <img src="assets/meng-zhi-wangzhe.png" width="86"> |
 
 > 插图均来自《洛克王国》官方立绘 / 官方海报。
 
