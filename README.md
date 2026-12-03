@@ -9,6 +9,7 @@ and the training, evaluation and inference pipelines behind them.
 **Now** · 在读研究生，机器人方向
 **Focus** · Embodied Agent · VLA · LLM / VLM · Infra（推理 + 平台）
 **Stack** · Python · C++ · Go · PyTorch · Kubernetes
+**MBTI** · INFJ
 
 [Homepage](https://lyx12345345.github.io/) · [GitHub](https://github.com/lyx12345345) · [Email](mailto:3621761593@qq.com)
 
