@@ -20,6 +20,10 @@ and the training, evaluation and inference pipelines behind them.
 
 我来自黑龙江牡丹江的雪乡。爱运动，也爱早起；能吃苦——物理意义上的，靠咖啡。雪乡的冬天教会我耐心：雪一层一层落，模型一版一版调。最着迷的还是物理和 AI 接壤的地方，从真实的运动与感知里，反过来理解模型。
 
+<img src="assets/snow-town.jpg" width="420" alt="雪乡：厚雪压在木屋上，红灯笼亮着">
+
+<sub>雪乡 · 黑龙江牡丹江</sub>
+
 > ✒️ 和其光，同其尘，心善缘，湛常存。
 
 ### 教育
