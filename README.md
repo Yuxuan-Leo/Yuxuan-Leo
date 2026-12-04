@@ -1,4 +1,4 @@
-# Liu Yuxuan 刘宇轩
+# Liu Yuxuan
 
 MSc in **AI & Robotics** · CUHK-Shenzhen · BSc in **Data Science & Big Data Technology** · HIT
 
